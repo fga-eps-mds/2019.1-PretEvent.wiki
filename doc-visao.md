@@ -1,5 +1,5 @@
 Documento de Visão
----------------------------
+======================
 
 Sumário
 ---------------
@@ -87,15 +87,38 @@ o Eventte é uma plataforma web que fará a gamificação dos eventos de âmbito
 ==================
 
 
-3.1 Usuario: 
+3.1 Usuário: 
+----------------
+|Nome | Descrição |
+|----- | ----------|
+| *Gestores de Eventos* | Pessoas que procuram meios de atrair um público maior para seus eventos |
+| *Alunos* | Pessoa que procura se informar e participar de eventos de seu interesse | 
 
-3.2 Principais Necessidades do Usuario: 
+3.2 Principais Necessidades do Usuário: 
+---------------
 
-3.3 Ambiente de Usuario:
+
+3.3 Ambiente de Usuário:
+---------------
+Eventte será uma aplicação web disponível nos browsers Google Chrome, Mozilla Firefox, Opera, Safari.
+
 3.4 Partes Envolvidas: 
+----------------
+| Nome | Descrição | Responsabilidades | Envolvimento |
+| ------- | ------ | ---------- | ----------- |
+|André Bargas | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|André Goretti Mota| Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|Breno Bezerra de Melo Alencar | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|Djorkaeff Alexandre | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|Felipe Augustini | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|Gustavo Carvalho | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|Ian Pereira de Sousa Rocha | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|Murilo Loiola Dantas | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|Rodrigo Dadamos | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+
 
 3.5 Alternativas e Concorrência:
-
+----------------
 
 4: Visão Geral do Produto
 =================
