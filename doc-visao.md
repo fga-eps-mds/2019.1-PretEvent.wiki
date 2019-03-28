@@ -5,38 +5,36 @@ Sumário
 ---------------
 1. Introdução
 
-    -1.1 Propostas
+    - 1.1 Propostas
 
-    -1.2 Escopo
+    - 1.2 Escopo
 
-    -1.3 Definições. Acrônimos e Abreviações
+    - 1.3 Definições. Acrônimos e Abreviações
 
-    -1.4 Visão Geral
+    - 1.4 Visão Geral
 2. Posicionamento
 
-    -2.1 Oportunidade de Negócio
+    - 2.1 Oportunidade de Negócio
     
-    -2.2 Descrição do Problema
+    - 2.2 Descrição do Problema
 
-    -2.3 Instrução de Posição do Produto
+    - 2.3 Instrução de Posição do Produto
 3. Descrição de Usuário
 
-    -3.1 Usuário
+    - 3.1 Usuário
 
-    -3.2 Principais Necessidades do Usuário
+    - 3.2 Principais Necessidades do Usuário
 
-    -3.3 Ambiente de Usuário
+    - 3.3 Ambiente de Usuário
 
-    -3.4 Partes Envolvidas
+    - 3.4 Partes Envolvidas
 
-    -3.5 Alternativas e Concorrência
+    - 3.5 Alternativas e Concorrência
 4. Visão Geral do Produto
 
-    -4.1 Escopo do Produto
+    - 4.1 Propósito do Produto
 
-    -4.2 Propósito do Produto
-
-    -4.3 Recursos do Produto
+    - 4.2 Recursos do Produto
 5. Restrições
 6. Referências
 
@@ -68,7 +66,7 @@ Este documento é dividido em 6 tópicos principais que visam descrever detalhad
 
 2.1 Oportunidade de Negócio: 
 ---------------
-Atualmente, um aluno da UnB, seja de qual campus for, possui mínimo interesse em participar em certos eventos e/ou palestras. Mas não necessariamente é culpa dele, pois certos eventos nem possuem divulgação ou se mostram realmente atrativos. Atraves da Eventte, os gestores de eventos podem deixa-los mais atraentes ao publico através de patrocinios, e/ou recompensas.
+Atualmente, um aluno da UnB, independente do campus, possui mínimo interesse em participar em certos eventos e/ou palestras. Mas não necessariamente é culpa dele, pois certos eventos nem possuem divulgação ou se mostram realmente atrativos. Atraves da Eventte, os gestores de eventos podem deixa-los mais atraentes ao publico através de patrocinios, e/ou recompensas.
 
 2.2 Descrição do Problema: 
 ---------------
@@ -123,14 +121,20 @@ Eventte será uma aplicação web disponível nos browsers Google Chrome, Mozill
 4: Visão Geral do Produto
 =================
 
-4.1 Escopo do Produto:
--------------
-
-4.2 Propósito do Produto: 
+4.1 Propósito do Produto: 
 --------------
+Eventte tem como objetivo ser uma plataforma web capaz de trazer mais interesse aos eventos acadêmicos através da gamificação dos própios, dando ao usuário vários tipos de recompensas e pontuações diferenciadas. Gerando assim, uma participação maior dos universitários em eventos que muitas vezes faltava apenas a divulgação certa.
 
-4.3 Recursos do Produto: 
+4.2 Recursos do Produto: 
 ---------------
+Através da web, o usuário poderá:
+- Visualizar uma lista de eventos que acontecerão.
+- Visualizar detalhes e proposta de cada evento.
+- Saber quais recompensas poderá ganhar.
+- Ter um perfil próprio com avatar customizável.
+- Obter pontos e Badgets exclusivas.
+- Poder criar o próprio evento, na categoria que desejar.
+- Ter acesso ao perfil de outros usuários.
 
 5: Restrições
 ==================
@@ -138,9 +142,9 @@ Eventte será uma aplicação web disponível nos browsers Google Chrome, Mozill
 - Precisa ser compatível com todos os browsers.
 - Será desenvolvida utilizando a linguagem Python e o framework Django.
 - Utilizará o modelo de Arquitetura MTV, que é uma variação do MVC.
-- É necessário estar conectado a internet para ter acesso a aplicação
+- É necessário estar conectado a internet para ter acesso a aplicação.
 
-6:Referências
+6: Referências
 ===================
 
 - IBM Knowledge Center - Documento de Visão: A estrutura de tópicos do documento de visão. Disponível em: https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm. Acesso em: 28 mar. 2019;
