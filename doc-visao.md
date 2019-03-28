@@ -18,7 +18,7 @@ Sumário
     
     -2.2 Descrição do Problema
 
-    -2.3 Posição do Problema
+    -2.3 Instrução de Posição do Produto
 3. Descrição de Usuário
 
     -3.1 Usuário
@@ -67,10 +67,21 @@ Este documento é dividido em 6 tópicos principais que visam descrever detalhad
 ===============
 
 2.1 Oportunidade de Negócio: 
+---------------
+Atualmente, um aluno da UnB, seja de qual campus for, possui mínimo interesse em participar em certos eventos e/ou palestras. Mas não necessariamente é culpa dele, pois certos eventos nem possuem divulgação ou se mostram realmente atrativos. Atraves da Eventte, os gestores de eventos podem deixa-los mais atraentes ao publico através de patrocinios, e/ou recompensas.
 
 2.2 Descrição do Problema: 
+---------------
+|Tipo | Descrição |
+| ------ | ----------- |
+|*O Problema é* | A falta de divulgação e interesse de Eventos universitarios |
+| *Afeta* | Os eventos pouco divulgados |
+| *Impacto é* | Pouco impacto de eventos universitários |
+| *Solução* | Eventte seria uma ótima plataforma que traria interesse dos alunos através de recompensas |
 
-2.3 Posição do Problema: 
+2.3 Instrução de Posição do Produto: 
+---------------
+o Eventte é uma plataforma web que fará a gamificação dos eventos de âmbito universitário, com o intuito de gerar maior interesse em movimento ao redor deles através das seguintes funcionalidades: Cada usuário terá um perfil com seu próprio avatar personalizado, cada evento possui como recompensa certa quantidade de pontos e/ou recompensas exclusivas, lista de eventos separados por categoria, recompensas que serão obtidas através de pontuação mínima que o usuário atingir.
 
 3: Descrição de Usuário 
 ==================
