@@ -106,15 +106,15 @@ Eventte será uma aplicação web disponível nos browsers Google Chrome, Mozill
 ----------------
 | Nome | Descrição | Responsabilidades | Envolvimento |
 | ------- | ------ | ---------- | ----------- |
-|André Bargas | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|André Hernandez bargas | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
 |André Goretti Mota| Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
 |Breno Bezerra de Melo Alencar | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
-|Djorkaeff Alexandre | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
-|Felipe Augustini | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|Djorkaeff Alexandre Vilela Pereira | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|Felipe Boccardi Silva Agustini | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
 |Gustavo Carvalho | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
 |Ian Pereira de Sousa Rocha | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
 |Murilo Loiola Dantas | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
-|Rodrigo Dadamos | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|Rodrigo Dadamos Lopes da Silva | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
 
 
 3.5 Alternativas e Concorrência:
@@ -124,13 +124,25 @@ Eventte será uma aplicação web disponível nos browsers Google Chrome, Mozill
 =================
 
 4.1 Escopo do Produto:
+-------------
 
 4.2 Propósito do Produto: 
+--------------
 
 4.3 Recursos do Produto: 
+---------------
 
 5: Restrições
 ==================
+- A aplicação terá que ser entregue ate Julho de 2019.
+- Precisa ser compatível com todos os browsers.
+- Será desenvolvida utilizando a linguagem Python e o framework Django.
+- Utilizará o modelo de Arquitetura MTV, que é uma variação do MVC.
+- É necessário estar conectado a internet para ter acesso a aplicação
 
 6:Referências
 ===================
+
+- IBM Knowledge Center - Documento de Visão: A estrutura de tópicos do documento de visão. Disponível em: https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm. Acesso em: 28 mar. 2019;
+- Projeto Receituário Médico - Documento de visão, Acessado em: 28/03/2019. Disponível em: https://github.com/fga-eps-mds/2017.2-Receita-Mais/wiki/Documento-de-Vis%C3%A3o
+- Projeto EmbelezaMais - Documento de visão, Acessado em: 28/03/2019. Disponível em: https://github.com/Software-Design-2017/EmbelezaMais/wiki/Documento-de-Vis%C3%A3o-Framework
