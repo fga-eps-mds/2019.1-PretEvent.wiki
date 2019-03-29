@@ -9,13 +9,13 @@ Sumário
 
     - 1.2 Escopo
 
-    - 1.3 Definições. Acrônimos e Abreviações
+    - 1.3 Definições, acrônimos e abreviações
 
     - 1.4 Visão Geral
 2. Posicionamento
 
     - 2.1 Oportunidade de Negócio
-    
+
     - 2.2 Descrição do Problema
 
     - 2.3 Instrução de Posição do Produto
@@ -44,75 +44,75 @@ Sumário
 1.1 Propostas:
 -----------
 
-O objetivo deste documento tem como apresentar as justificativas para o desenvolvimento da aplicação Web Eventte, e aonde ela se encaixará. Também tem como objetivo auxiliar a equipe de desenvolvimento, deixando claro a ideia principal do sistema e cada ferramenta que será adotada. Visa promover o entendimento fácil do leitor seja ele usuário ou desenvolvedor.
+<p align="justify">Este documento tem como objetivo apresentar as justificativas para o desenvolvimento da aplicação *web* Pret Event, trazendo as características e utilidades do produto. Também tem como objetivo auxiliar a equipe de desenvolvimento, deixando claro a ideia principal do sistema e cada ferramenta que será adotada. Além disso, visa promover o entendimento fácil do leitor, seja ele usuário ou desenvolvedor.</p>
 
-1.2 Escopo: 
+1.2 Escopo:
 ---------------
-Neste documento estará contido os problemas que a aplicação tenta resolver, como tenta resolver e quais funcionalidades ela adota. Este documento será sempre atualizado enquanto a aplicação estiver sendo desenvolvida.
+<p align="justify">Neste documento estará contido os problemas que a aplicação precisa resolver, como tenta resolver e quais funcionalidades ela adota. Este documento será sempre atualizado conforme a aplicação estiver sendo desenvolvida.</p>
 
-1.3 Definições, Acrônimos e Abreviações: 
+1.3 Definições, acrônimos e abreviações:
 -------------
-- FGA - Faculdade do Gama (UnB)
-- UnB - Universidade de Brasília
-- MDS - Métodos de Desenvolvimento de Software
-- EPS - Engenharia de Produto de software
+- **FGA** - Faculdade do Gama (UnB)
+- **UnB** - Universidade de Brasília
+- **MDS** - Métodos de Desenvolvimento de Software
+- **EPS** - Engenharia de Produto de software
 
 1.4 Visão Geral:
 ------------
-Este documento é dividido em 6 tópicos principais que visam descrever detalhadamente desde as características da aplicação, apresentando uma visão clara dos desenvolvedores, dificuldades, impedimentos, requisitos e principalmente benefícios desejados.
+<p align="justify">Este documento é dividido em 6 tópicos principais que visam descrever detalhadamente as características da aplicação, apresentando uma visão clara dos desenvolvedores, dificuldades, impedimentos, requisitos e, principalmente, objetivos desejados.</p>
 
 2: Posicionamento
 ===============
 
-2.1 Oportunidade de Negócio: 
+2.1 Oportunidade de Negócio:
 ---------------
-Atualmente, um aluno da UnB, independente do campus, possui mínimo interesse em participar em certos eventos e/ou palestras. Mas não necessariamente é culpa dele, pois certos eventos nem possuem divulgação ou se mostram realmente atrativos. Atraves da Eventte, os gestores de eventos podem deixa-los mais atraentes ao publico através de patrocinios, e/ou recompensas.
+<p align="justify">Atualmente, um estudante da UnB, independente do câmpus, possui pouco interesse ou disposição em participar de certos eventos, como palestras, cursos, oficinas e outros. Nesse sentido, a falta de divulgação e exposição de tais eventos apresenta-se como grande obstáculo para que os estudantes participem de tais atividades extra-classe.</p><p align="justify">Através da Pret Event, os gestores de eventos podem utilizar-se de um sistema de recompensas diversas para atrair o público desejado, até mesmo buscando o apoio de patrocinadores.</p>
 
-2.2 Descrição do Problema: 
+2.2 Descrição do Problema:
 ---------------
-|Tipo | Descrição |
+|<div align="center">Tipo</div> | <div align="center">Descrição</div> |
 | ------ | ----------- |
-|*O Problema é* | A falta de divulgação e interesse de Eventos universitarios |
-| *Afeta* | Os eventos pouco divulgados |
-| *Impacto é* | Pouco impacto de eventos universitários |
-| *Solução* | Eventte seria uma ótima plataforma que traria interesse dos alunos através de recompensas |
+|<div align="center">*O Problema é*</div> | <div align="center">a falta de divulgação e participação de eventos universitários |
+| <div align="center">*Afeta*</div> | <div align="center">os eventos pouco divulgados |
+| <div align="center">*Impacto é*</div> | <div align="center">baixo aproveitamento de eventos universitários |
+| <div align="center">*Solução*</div> | <div align="center">Pret Event seria uma ótima plataforma para atrair o interesse dos alunos através de recompensas |
 
-2.3 Instrução de Posição do Produto: 
+2.3 Instrução de Posição do Produto:
 ---------------
-o Eventte é uma plataforma web que fará a gamificação dos eventos de âmbito universitário, com o intuito de gerar maior interesse em movimento ao redor deles através das seguintes funcionalidades: Cada usuário terá um perfil com seu próprio avatar personalizado, cada evento possui como recompensa certa quantidade de pontos e/ou recompensas exclusivas, lista de eventos separados por categoria, recompensas que serão obtidas através de pontuação mínima que o usuário atingir.
+<p align="justify">O Pret Event é uma plataforma *web* que tem como objetivo realizar a *gamificação* dos eventos de âmbito universitário, com o intuito de gerar maior interesse por parte dos estudantes. </p><p align="justify">Para isso, o aplicativo contará com as seguintes funcionalidades: cada usuário terá um perfil com seu próprio avatar personalizável, cada evento ofertará como recompensa certa quantidade de pontos e/ou recompensas exclusivas, lista de eventos separados por categoria, recompensas que serão obtidas através de pontuação mínima que o usuário atingir.</p>
 
-3: Descrição de Usuário 
+3: Descrição de Usuário
 ==================
 
 
-3.1 Usuário: 
+3.1 Usuário:
 ----------------
-|Nome | Descrição |
+|<div align="center">Nome</div> | <div align="center">Descrição</div> |
 |----- | ----------|
-| *Gestores de Eventos* | Pessoas que procuram meios de atrair um público maior para seus eventos |
-| *Alunos* | Pessoa que procura se informar e participar de eventos de seu interesse | 
+| <div align="center">*Gestores de Eventos*</div> | <div align="center">Pessoas que procuram meios de atrair um público maior para seus eventos</div> |
+| <div align="center">*Alunos*</div> | <div align="center">Pessoa que procura se informar e participar de eventos de seu interesse</div> |
 
-3.2 Principais Necessidades do Usuário: 
+3.2 Principais Necessidades do Usuário:
 ---------------
 
 
 3.3 Ambiente de Usuário:
 ---------------
-Eventte será uma aplicação web disponível nos browsers Google Chrome, Mozilla Firefox, Opera, Safari.
+<p align="justify">Pret Event será uma aplicação *web* disponível nos navegadores Google Chrome, Mozilla Firefox, Opera, Safari.</p>
 
-3.4 Partes Envolvidas: 
+3.4 Partes Envolvidas:
 ----------------
-| Nome | Descrição | Responsabilidades | Envolvimento |
+| <div align="center">Nome</div> | <div align="center">Descrição</div> | <div align="center">Responsabilidades</div> | <div align="center">Envolvimento</div> |
 | ------- | ------ | ---------- | ----------- |
-|André Hernandez bargas | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
-|André Goretti Mota| Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
-|Breno Bezerra de Melo Alencar | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
-|Djorkaeff Alexandre Vilela Pereira | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
-|Felipe Boccardi Silva Agustini | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
-|Gustavo Carvalho | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
-|Ian Pereira de Sousa Rocha | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
-|Murilo Loiola Dantas | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
-|Rodrigo Dadamos Lopes da Silva | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| Alto|
+|<div align="center">André Hernandez bargas</div> | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| <div align="center">Alto</div>|
+|<div align="center">André Goretti Mota</div>| Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| <div align="center">Alto</div>|
+|<div align="center">Breno Bezerra de Melo Alencar</div> | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| <div align="center">Alto</div>|
+|<div align="center">Djorkaeff Alexandre Vilela Pereira</div> | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| <div align="center">Alto</div>|
+|<div align="center">Felipe Boccardi Silva Agustini</div> | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| <div align="center">Alto</div>|
+|<div align="center">Gustavo Carvalho</div> | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| <div align="center">Alto</div>|
+|<div align="center">Ian Pereira de Sousa Rocha</div> | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| <div align="center">Alto</div>|
+|<div align="center">Murilo Loiola Dantas</div> | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada| <div align="center">Alto</div>|
+|<div align="center">Rodrigo Dadamos Lopes da Silva</div> | Desenvolvedor| Desenvolver a aplicação e manter a documentação atualizada|<div align="center">Alto</div>|
 
 
 3.5 Alternativas e Concorrência:
@@ -121,25 +121,25 @@ Eventte será uma aplicação web disponível nos browsers Google Chrome, Mozill
 4: Visão Geral do Produto
 =================
 
-4.1 Propósito do Produto: 
+4.1 Propósito do Produto:
 --------------
-Eventte tem como objetivo ser uma plataforma web capaz de trazer mais interesse aos eventos acadêmicos através da gamificação dos própios, dando ao usuário vários tipos de recompensas e pontuações diferenciadas. Gerando assim, uma participação maior dos universitários em eventos que muitas vezes faltava apenas a divulgação certa.
+<p align="justify">Pret Event tem como objetivo ser uma plataforma *web* capaz de trazer mais público aos eventos acadêmicos através da *gamificação* dos própios, dando ao usuário vários tipos de recompensas e pontuações diferenciadas. Dessa forma, espera-se uma participação maior por parte dos universitários em eventos antes pouco divulgados.</p>
 
-4.2 Recursos do Produto: 
+4.2 Recursos do Produto:
 ---------------
-Através da web, o usuário poderá:
+Através da *web*, o usuário poderá:
 - Visualizar uma lista de eventos que acontecerão.
 - Visualizar detalhes e proposta de cada evento.
 - Saber quais recompensas poderá ganhar.
-- Ter um perfil próprio com avatar customizável.
-- Obter pontos e Badgets exclusivas.
-- Poder criar o próprio evento, na categoria que desejar.
+- Ter um perfil próprio com avatar personalizável.
+- Obter pontos e *badgets* exclusivas.
+- Criar o próprio evento, na categoria que desejar.
 - Ter acesso ao perfil de outros usuários.
 
 5: Restrições
 ==================
-- A aplicação terá que ser entregue ate Julho de 2019.
-- Precisa ser compatível com todos os browsers.
+- A aplicação deverá ser entregue funcionalmente até Julho de 2019.
+- Precisa ser compatível com todos os navegadores supracitados.
 - Será desenvolvida utilizando a linguagem Python e o framework Django.
 - Utilizará o modelo de Arquitetura MTV, que é uma variação do MVC.
 - É necessário estar conectado a internet para ter acesso a aplicação.
