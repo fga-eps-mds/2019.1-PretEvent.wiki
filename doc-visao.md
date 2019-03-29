@@ -32,7 +32,7 @@ Sumário
 5. [Restrições](#restricoes)
 6. [Referências](#referencias)
 
-<a name="instrucao"/>
+<a name="introducao"/>
 1: Introdução
 ===============
 <a name="propostas"/>
