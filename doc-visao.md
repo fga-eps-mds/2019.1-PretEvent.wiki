@@ -4,37 +4,38 @@ Documento de Visão
 Sumário
 ---------------
 1. [Introdução](#header1)
-    - 1.1 [Propostas](#propostas)
-    - 1.2 [Escopo](#escopo)
-    - 1.3 [Definições, acrônimos e abreviações](#definições)
-    - 1.4 [Visão Geral](#visão)
+    - 1.1 [Propostas](#sub1)
+    - 1.2 [Escopo](#sub2)
+    - 1.3 [Definições, acrônimos e abreviações](#sub3)
+    - 1.4 [Visão Geral](#sub4)
 
 
 2. [Posicionamento](#header2)
-    - 2.1 [Oportunidade de Negócio](#oportunidade)
-    - 2.2 [Descrição do Problema](#descrição)
-    - 2.3 [Instrução de Posição do Produto](#instrução)
+    - 2.1 [Oportunidade de Negócio](#sub5)
+    - 2.2 [Descrição do Problema](#sub6)
+    - 2.3 [Instrução de Posição do Produto](#sub7)
 
 
 3. [Descrição de Usuário](#header3)
-    - 3.1 [Usuário](#usuário)
-    - 3.2 [Principais Necessidades do Usuário](#principais)
-    - 3.3 [Ambiente de Usuário](#ambiente)
-    - 3.4 [Partes Envolvidas](#partes)
-    - 3.5 [Alternativas e Concorrência](#alternativas)
+    - 3.1 [Usuário](#sub8)
+    - 3.2 [Principais Necessidades do Usuário](#sub9)
+    - 3.3 [Ambiente de Usuário](#sub10)
+    - 3.4 [Partes Envolvidas](#sub11)
+    - 3.5 [Alternativas e Concorrência](#sub12)
 
 
 4. [Visão Geral do Produto](#header4)
-    - 4.1 [Propósito do Produto](#propósito)
-    - 4.2 [Recursos do Produto](#recursos)
+    - 4.1 [Propósito do Produto](#sub13)
+    - 4.2 [Recursos do Produto](#sub14)
 
 
 5. [Restrições](#header5)
 6. [Referências](#header6)
 
-
+<a name="header1"/>
 1: Introdução
 ===============
+<a name="sub1"/>
 1.1 Propostas:
 -----------
 <p align="justify">Este documento tem como objetivo apresentar as justificativas para o desenvolvimento da aplicação web Pret Event, trazendo as características e utilidades do produto. Também tem como objetivo auxiliar a equipe de desenvolvimento, deixando claro a ideia principal do sistema e cada ferramenta que será adotada. Além disso, visa promover o entendimento fácil do leitor, seja ele usuário ou desenvolvedor.</p>
