@@ -1,8 +1,7 @@
 Documento de Visão
 ======================
 
-Sumário
----------------
+# Sumário
 1. [Introdução](#header1)
     - 1.1 [Propostas](#sub1)
     - 1.2 [Escopo](#sub2)
@@ -32,12 +31,13 @@ Sumário
 5. [Restrições](#header5)
 6. [Referências](#header6)
 
-<a name="header1"/>
-1: Introdução
-===============
+---
+
+<a name="header1">
+## 1: Introdução
+
 <a name="sub1"/>
-1.1 Propostas:
------------
+### 1.1 Propostas:
 <p align="justify">Este documento tem como objetivo apresentar as justificativas para o desenvolvimento da aplicação web Pret Event, trazendo as características e utilidades do produto. Também tem como objetivo auxiliar a equipe de desenvolvimento, deixando claro a ideia principal do sistema e cada ferramenta que será adotada. Além disso, visa promover o entendimento fácil do leitor, seja ele usuário ou desenvolvedor.</p>
 
 1.2 Escopo:
